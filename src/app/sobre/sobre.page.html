@@ -1,0 +1,48 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Sobre o Ionic</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" [style.--background]="backgroundColor">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Sobre</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="container">
+
+    <div class="range-group">
+      <label class="label red">R</label>
+      <input type="range" id="r" min="0" max="255" value="0">
+    </div>
+
+
+    <div class="range-group">
+      <label class="label green">G</label>
+      <input type="range" id="g" min="0" max="255" value="0">
+    </div>
+
+    <div class="range-group">
+      <label class="label blue">B</label>
+      <input type="range" id="b" min="0" max="255" value="0">
+    </div>
+
+
+    <button (click)="alterarBotao()">
+      botao
+    </button>
+
+    <button (click)="alterarFundo()">
+      fundo
+    </button>
+
+    <button (click)="irParaHome()">
+      voltar
+    </button>
+
+
+  </div>
+
+</ion-content>

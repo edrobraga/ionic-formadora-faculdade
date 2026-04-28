@@ -1,0 +1,31 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>
+      Cartão de Identificação
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" >
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Blank</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div id="container">
+    <img src="assets/minha-imagem.png" alt="Minha Foto">
+
+    <h3>Nome: Pedro Henrique Braga Rosa</h3>
+    <p><strong>Universidade:</strong> Unisuam</p>
+    <p><strong>Turma:</strong> Análise e Desenvolvimento de Sistemas</p>
+    <p><strong>Unidade:</strong> Bonsucesso</p>
+    <p><strong>Turno:</strong> Manhã -- 3° período</p>
+
+  </div>
+
+  <button (click)="irParaSobre()">
+    Tela sobre
+  </button>
+
+</ion-content>

@@ -1,0 +1,44 @@
+#container {
+  color: black;
+  margin: 5%;
+  padding: 10px;
+}
+
+ion-title {
+  text-align: center;
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+  margin: 0;
+  padding: 15px;
+}
+
+#container a {
+  text-decoration: none;
+}
+
+img {
+  width: 170px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+button {
+
+  margin: 3%;
+  padding: 10px;
+  border-radius: 10%;
+  background-color: rgb(0, 62, 179);
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+}
+
